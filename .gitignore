@@ -1,0 +1,13 @@
+/.gradle/
+/**/build/
+/.vibelab/
+/assets/
+/.agents/
+/.pico-env.json
+/local.properties
+.env*
+*.jks
+*.keystore
+*.apk
+*.aab
+.DS_Store
